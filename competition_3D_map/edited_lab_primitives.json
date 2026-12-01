@@ -1,0 +1,288 @@
+{
+  "source_path": "/Users/tlala/work/RoboticsSpecialization-UPenn-AerialRobotics/realsense_3d_reconstruction/captures/session_20261130_225715/slam_optitrack_3cm/map_tsdf_mesh_3cm.ply",
+  "source_kind": "mesh",
+  "up_axis": "y",
+  "voxel_size_m": 0.03,
+  "floor_height": null,
+  "objects": [
+    {
+      "id": 9,
+      "type": "line",
+      "name": "Line_9",
+      "color": "#3d9be9",
+      "thickness": 0.06,
+      "profile": "cylinder",
+      "wall_height": 2,
+      "points": [
+        [
+          -0.4494881243685558,
+          -0.029150827674598645,
+          3.001857368631414
+        ],
+        [
+          -0.4566686458721283,
+          0.5861638833827056,
+          3.034112795152783
+        ]
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true
+    },
+    {
+      "id": 28,
+      "type": "line",
+      "name": "Line_28",
+      "color": "#3d9be9",
+      "thickness": 0.06,
+      "profile": "cylinder",
+      "wall_height": 2,
+      "points": [
+        [
+          -0.1328936111014687,
+          -0.030154256413252867,
+          2.8753013137134538
+        ],
+        [
+          -0.16089426512649685,
+          0.6386787701576986,
+          2.9406609231673717
+        ]
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true
+    },
+    {
+      "id": 31,
+      "type": "line",
+      "name": "Line_31",
+      "color": "#3d9be9",
+      "thickness": 0.06,
+      "profile": "cylinder",
+      "wall_height": 2,
+      "points": [
+        [
+          -1.0706618043749183,
+          0.6180278001764876,
+          2.3514592159432475
+        ],
+        [
+          -1.0283302013097546,
+          -0.025339329269527422,
+          2.257701319102269
+        ]
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true
+    },
+    {
+      "id": 36,
+      "type": "line",
+      "name": "Line_36",
+      "color": "#3d9be9",
+      "thickness": 0.06,
+      "profile": "cylinder",
+      "wall_height": 2,
+      "points": [
+        [
+          -0.7489662708991551,
+          0.6346994658665222,
+          2.0782830728147523
+        ],
+        [
+          -0.7308018995887045,
+          -0.018883654502588776,
+          2.0798824180128275
+        ]
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true
+    },
+    {
+      "id": 41,
+      "type": "bbox",
+      "name": "BBox_41",
+      "color": "#e07a5f",
+      "visible": true,
+      "position": [
+        -0.8690476969943235,
+        0.3754119943827391,
+        0.2724229176775499
+      ],
+      "size": [
+        0.35103564287324185,
+        0.8,
+        0.31830579016000415
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 42,
+      "type": "bbox",
+      "name": "BBox_42",
+      "color": "#aa7941",
+      "visible": true,
+      "position": [
+        -0.856919577856919,
+        0.3754119943827391,
+        0.2833417692351743
+      ],
+      "size": [
+        0.38321529312444536,
+        0.8,
+        0.5897788998303213
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 45,
+      "type": "line",
+      "name": "Line_45",
+      "color": "#3d9be9",
+      "thickness": 0.06,
+      "profile": "cylinder",
+      "wall_height": 2,
+      "points": [
+        [
+          0.8905603453740556,
+          0.7294758437350032,
+          3.3928408469804685
+        ],
+        [
+          0.91571704316269,
+          0.056846247911222836,
+          3.304474453107895
+        ]
+      ],
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true
+    }
+  ],
+  "exported_files": [
+    "/Users/tlala/work/RoboticsSpecialization-UPenn-AerialRobotics/realsense_3d_reconstruction/captures/session_20261130_225715/slam_optitrack_3cm/edited/edited_lab_mesh.ply",
+    "/Users/tlala/work/RoboticsSpecialization-UPenn-AerialRobotics/realsense_3d_reconstruction/captures/session_20261130_225715/slam_optitrack_3cm/edited/edited_lab_pointcloud_3cm.ply",
+    "/Users/tlala/work/RoboticsSpecialization-UPenn-AerialRobotics/realsense_3d_reconstruction/captures/session_20261130_225715/slam_optitrack_3cm/edited/edited_lab_voxels_3cm.ply",
+    "/Users/tlala/work/RoboticsSpecialization-UPenn-AerialRobotics/realsense_3d_reconstruction/captures/session_20261130_225715/slam_optitrack_3cm/edited/edited_lab_voxel_boxes_3cm.ply",
+    "/Users/tlala/work/RoboticsSpecialization-UPenn-AerialRobotics/realsense_3d_reconstruction/captures/session_20261130_225715/slam_optitrack_3cm/edited/edited_lab_occupancy_grid_3cm.npz"
+  ],
+  "exported_at": "2026-12-01 01:18:48"
+}
