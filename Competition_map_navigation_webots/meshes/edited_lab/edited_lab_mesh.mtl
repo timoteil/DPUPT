@@ -1,0 +1,9 @@
+# Material for edited_lab_mesh.obj
+newmtl edited_lab_mat
+Ka 0.25 0.25 0.25
+Kd 1.00 1.00 1.00
+Ks 0.00 0.00 0.00
+Ns 10.0
+d 1.0
+illum 1
+map_Kd edited_lab_colors.png

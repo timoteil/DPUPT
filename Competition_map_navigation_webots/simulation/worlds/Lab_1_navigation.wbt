@@ -1,0 +1,92 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "../protos/Crazyflie.proto"
+
+WorldInfo {
+  info [
+    "Lab 1 — progressive navigation in migrated edited lab scene (Webots)."
+    "Scene: session_20261130_225715/slam_optitrack_3cm/edited (Crazyflie Z-up frame)."
+    "Edit step1_position.py … step4_acceleration.py in Lab_1_navigation/."
+    "Set STAGE in crazyflie_controller_lab_1_navigation.py and reload."
+  ]
+  title "Lab 1 navigation — edited lab scene"
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.2349 0.3614 0.9023 1.2483
+  position -0.8 -1.5 1.35
+  follow "Crazyflie"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+  translation 0 0 -0.28
+  size 20 20
+}
+DEF LAB_FLOOR_COLLIDER Solid {
+  name "lab_floor_collider"
+  boundingObject Plane {
+  }
+}
+DEF EDITED_LAB_SCENE Solid {
+  name "edited_lab_scene"
+  children [
+    CadShape {
+      url [
+        "../../meshes/edited_lab/edited_lab_mesh.obj"
+      ]
+      castShadows FALSE
+      isPickable FALSE
+    }
+  ]
+}
+DEF LAB_OBSTACLES Group {
+  children [
+    Solid {
+      translation -0.62165 1.5036 0.63145
+      name "obstacle_O0"
+      boundingObject Box {
+        size 0.7631 0.713 1.3081
+      }
+    }
+    Solid {
+      translation 0.8805 0.2856 0.5463
+      name "obstacle_O1"
+      boundingObject Box {
+        size 0.497 0.713 1.1378
+      }
+    }
+    Solid {
+      translation 0.6353 2.56495 0.3709
+      name "obstacle_O2"
+      boundingObject Box {
+        size 1.1648 1.2199 0.787
+      }
+    }
+    Solid {
+      translation -1.0035 -0.6605 0.4928
+      name "obstacle_O3"
+      boundingObject Box {
+        size 0.8768 0.5414 1.0308
+      }
+    }
+    Solid {
+      translation -0.87205 3.39605 0.50075
+      name "obstacle_O7"
+      boundingObject Box {
+        size 0.3307 0.1761 1.0467
+      }
+    }
+  ]
+}
+Crazyflie {
+  translation 0 0 0.015
+  rotation 0 0 1 0
+  controller "crazyflie_controller_lab_1_navigation"
+  supervisor TRUE
+}

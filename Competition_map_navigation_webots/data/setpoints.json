@@ -1,0 +1,589 @@
+{
+  "scene": "edited_lab_mesh.ply",
+  "ordering": "cross_arena",
+  "num_setpoints": 35,
+  "min_obstacle_clearance_m": 0.4,
+  "coordinate_frames": {
+    "crazyflie_zup_m": "Right-handed Z-up meters matching axis_calibration_6.json (x_cf = -x_motive, y_cf = +z_motive, z_cf = +y_motive)",
+    "motive_yup_m": "OptiTrack Motive Y-up meters matching edited_lab_mesh.ply",
+    "R_cf_from_motive": [
+      [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ]
+  },
+  "setpoints": [
+    {
+      "order": 0,
+      "id": "SP00",
+      "position_crazyflie_zup_m": [
+        -0.1028,
+        -1.06,
+        0.4574
+      ],
+      "position_motive_yup_m": [
+        0.1028,
+        0.4574,
+        -1.06
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.41
+    },
+    {
+      "order": 1,
+      "id": "SP01",
+      "position_crazyflie_zup_m": [
+        0.7372,
+        3.2,
+        1.4174
+      ],
+      "position_motive_yup_m": [
+        -0.7372,
+        1.4174,
+        3.2
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.6535
+    },
+    {
+      "order": 2,
+      "id": "SP02",
+      "position_crazyflie_zup_m": [
+        -0.4628,
+        -0.46,
+        1.6574
+      ],
+      "position_motive_yup_m": [
+        0.4628,
+        1.6574,
+        -0.46
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.6572
+    },
+    {
+      "order": 3,
+      "id": "SP03",
+      "position_crazyflie_zup_m": [
+        0.3172,
+        3.62,
+        0.6374
+      ],
+      "position_motive_yup_m": [
+        -0.3172,
+        0.6374,
+        3.62
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4451
+    },
+    {
+      "order": 4,
+      "id": "SP04",
+      "position_crazyflie_zup_m": [
+        -0.4628,
+        0.98,
+        1.6574
+      ],
+      "position_motive_yup_m": [
+        0.4628,
+        1.6574,
+        0.98
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4077
+    },
+    {
+      "order": 5,
+      "id": "SP05",
+      "position_crazyflie_zup_m": [
+        1.2172,
+        1.04,
+        0.7574
+      ],
+      "position_motive_yup_m": [
+        -1.2172,
+        0.7574,
+        1.04
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4076
+    },
+    {
+      "order": 6,
+      "id": "SP06",
+      "position_crazyflie_zup_m": [
+        -1.0028,
+        -0.94,
+        1.4174
+      ],
+      "position_motive_yup_m": [
+        1.0028,
+        1.4174,
+        -0.94
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4093
+    },
+    {
+      "order": 7,
+      "id": "SP07",
+      "position_crazyflie_zup_m": [
+        0.8572,
+        1.52,
+        0.9974
+      ],
+      "position_motive_yup_m": [
+        -0.8572,
+        0.9974,
+        1.52
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4935
+    },
+    {
+      "order": 8,
+      "id": "SP08",
+      "position_crazyflie_zup_m": [
+        -0.4028,
+        -1.6,
+        1.2974
+      ],
+      "position_motive_yup_m": [
+        0.4028,
+        1.2974,
+        -1.6
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.7465
+    },
+    {
+      "order": 9,
+      "id": "SP09",
+      "position_crazyflie_zup_m": [
+        0.3172,
+        1.88,
+        1.1774
+      ],
+      "position_motive_yup_m": [
+        -0.3172,
+        1.1774,
+        1.88
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4198
+    },
+    {
+      "order": 10,
+      "id": "SP10",
+      "position_crazyflie_zup_m": [
+        -1.0628,
+        -1.6,
+        0.5174
+      ],
+      "position_motive_yup_m": [
+        1.0628,
+        0.5174,
+        -1.6
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.5123
+    },
+    {
+      "order": 11,
+      "id": "SP11",
+      "position_crazyflie_zup_m": [
+        1.2172,
+        1.94,
+        1.4774
+      ],
+      "position_motive_yup_m": [
+        -1.2172,
+        1.4774,
+        1.94
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.7132
+    },
+    {
+      "order": 12,
+      "id": "SP12",
+      "position_crazyflie_zup_m": [
+        -1.0628,
+        0.02,
+        0.5774
+      ],
+      "position_motive_yup_m": [
+        1.0628,
+        0.5774,
+        0.02
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4098
+    },
+    {
+      "order": 13,
+      "id": "SP13",
+      "position_crazyflie_zup_m": [
+        1.1572,
+        2.66,
+        1.1774
+      ],
+      "position_motive_yup_m": [
+        -1.1572,
+        1.1774,
+        2.66
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.413
+    },
+    {
+      "order": 14,
+      "id": "SP14",
+      "position_crazyflie_zup_m": [
+        -1.0628,
+        0.68,
+        1.0574
+      ],
+      "position_motive_yup_m": [
+        1.0628,
+        1.0574,
+        0.68
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4709
+    },
+    {
+      "order": 15,
+      "id": "SP15",
+      "position_crazyflie_zup_m": [
+        1.2172,
+        3.62,
+        0.5774
+      ],
+      "position_motive_yup_m": [
+        -1.2172,
+        0.5774,
+        3.62
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4451
+    },
+    {
+      "order": 16,
+      "id": "SP16",
+      "position_crazyflie_zup_m": [
+        -0.4028,
+        0.32,
+        1.2374
+      ],
+      "position_motive_yup_m": [
+        0.4028,
+        1.2374,
+        0.32
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.7633
+    },
+    {
+      "order": 17,
+      "id": "SP17",
+      "position_crazyflie_zup_m": [
+        0.4372,
+        2.54,
+        1.5374
+      ],
+      "position_motive_yup_m": [
+        -0.4372,
+        1.5374,
+        2.54
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.773
+    },
+    {
+      "order": 18,
+      "id": "SP18",
+      "position_crazyflie_zup_m": [
+        0.3772,
+        -1.66,
+        0.9374
+      ],
+      "position_motive_yup_m": [
+        -0.3772,
+        0.9374,
+        -1.66
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.9208
+    },
+    {
+      "order": 19,
+      "id": "SP19",
+      "position_crazyflie_zup_m": [
+        -1.1828,
+        1.4,
+        1.6574
+      ],
+      "position_motive_yup_m": [
+        1.1828,
+        1.6574,
+        1.4
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.413
+    },
+    {
+      "order": 20,
+      "id": "SP20",
+      "position_crazyflie_zup_m": [
+        1.1572,
+        -0.7,
+        0.6974
+      ],
+      "position_motive_yup_m": [
+        -1.1572,
+        0.6974,
+        -0.7
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.6297
+    },
+    {
+      "order": 21,
+      "id": "SP21",
+      "position_crazyflie_zup_m": [
+        -0.1628,
+        2.96,
+        1.1174
+      ],
+      "position_motive_yup_m": [
+        0.1628,
+        1.1174,
+        2.96
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4137
+    },
+    {
+      "order": 22,
+      "id": "SP22",
+      "position_crazyflie_zup_m": [
+        1.1572,
+        -1.54,
+        1.3574
+      ],
+      "position_motive_yup_m": [
+        -1.1572,
+        1.3574,
+        -1.54
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.7814
+    },
+    {
+      "order": 23,
+      "id": "SP23",
+      "position_crazyflie_zup_m": [
+        -1.1828,
+        2.24,
+        0.6374
+      ],
+      "position_motive_yup_m": [
+        1.1828,
+        0.6374,
+        2.24
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4202
+    },
+    {
+      "order": 24,
+      "id": "SP24",
+      "position_crazyflie_zup_m": [
+        1.1572,
+        0.02,
+        1.7174
+      ],
+      "position_motive_yup_m": [
+        -1.1572,
+        1.7174,
+        0.02
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.6029
+    },
+    {
+      "order": 25,
+      "id": "SP25",
+      "position_crazyflie_zup_m": [
+        -0.4628,
+        2.36,
+        0.8774
+      ],
+      "position_motive_yup_m": [
+        0.4628,
+        0.8774,
+        2.36
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4999
+    },
+    {
+      "order": 26,
+      "id": "SP26",
+      "position_crazyflie_zup_m": [
+        0.5572,
+        -1.18,
+        0.9974
+      ],
+      "position_motive_yup_m": [
+        -0.5572,
+        0.9974,
+        -1.18
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.9877
+    },
+    {
+      "order": 27,
+      "id": "SP27",
+      "position_crazyflie_zup_m": [
+        -0.4028,
+        1.76,
+        1.7174
+      ],
+      "position_motive_yup_m": [
+        0.4028,
+        1.7174,
+        1.76
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4319
+    },
+    {
+      "order": 28,
+      "id": "SP28",
+      "position_crazyflie_zup_m": [
+        0.4372,
+        -0.58,
+        0.8774
+      ],
+      "position_motive_yup_m": [
+        -0.4372,
+        0.8774,
+        -0.58
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.5451
+    },
+    {
+      "order": 29,
+      "id": "SP29",
+      "position_crazyflie_zup_m": [
+        -1.0028,
+        2.84,
+        1.1774
+      ],
+      "position_motive_yup_m": [
+        1.0028,
+        1.1774,
+        2.84
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4925
+    },
+    {
+      "order": 30,
+      "id": "SP30",
+      "position_crazyflie_zup_m": [
+        0.7372,
+        0.5,
+        1.5374
+      ],
+      "position_motive_yup_m": [
+        -0.7372,
+        1.5374,
+        0.5
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4222
+    },
+    {
+      "order": 31,
+      "id": "SP31",
+      "position_crazyflie_zup_m": [
+        -0.2828,
+        3.5,
+        0.8174
+      ],
+      "position_motive_yup_m": [
+        0.2828,
+        0.8174,
+        3.5
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4242
+    },
+    {
+      "order": 32,
+      "id": "SP32",
+      "position_crazyflie_zup_m": [
+        0.1972,
+        0.02,
+        0.7574
+      ],
+      "position_motive_yup_m": [
+        -0.1972,
+        0.7574,
+        0.02
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4348
+    },
+    {
+      "order": 33,
+      "id": "SP33",
+      "position_crazyflie_zup_m": [
+        -1.1228,
+        3.56,
+        1.4174
+      ],
+      "position_motive_yup_m": [
+        1.1228,
+        1.4174,
+        3.56
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4096
+    },
+    {
+      "order": 34,
+      "id": "SP34",
+      "position_crazyflie_zup_m": [
+        0.1972,
+        0.98,
+        0.4574
+      ],
+      "position_motive_yup_m": [
+        -0.1972,
+        0.4574,
+        0.98
+      ],
+      "acceptance_radius_m": 0.2,
+      "min_clearance_m": 0.4682
+    }
+  ]
+}
